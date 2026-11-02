@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>cowboyeu-hermes — Personal Automation App</title>
+<style>
+  :root{color-scheme:dark}
+  body{margin:0;background:#0b0d0c;color:#e8ede9;font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+  .wrap{max-width:720px;margin:0 auto;padding:56px 24px 80px}
+  h1{font-size:30px;line-height:1.25;margin:0 0 8px}
+  .sub{color:#9aa59c;margin:0 0 36px}
+  h2{font-size:19px;margin:36px 0 10px;color:#c6ff3d}
+  ul{padding-left:20px;margin:10px 0}
+  li{margin:6px 0}
+  a{color:#c6ff3d}
+  .box{border:1px solid #232a24;border-radius:12px;padding:18px 20px;margin:22px 0;background:#101412}
+  footer{margin-top:48px;padding-top:20px;border-top:1px solid #232a24;color:#7d8a80;font-size:14px}
+  code{background:#181d19;padding:2px 6px;border-radius:5px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>cowboyeu-hermes</h1>
+  <p class="sub">Personal automation app — single user, owner-operated</p>
+
+  <div class="box">
+    <strong>What this app is.</strong>
+    A private, self-hosted automation assistant used by exactly one person: the owner of the
+    <em>CowboyEU9999</em> YouTube channel. It is not offered to the public, has no sign-up,
+    and is not a commercial product.
+  </div>
+
+  <h2>What it does with Google data</h2>
+  <ul>
+    <li><strong>YouTube Data API v3</strong> — uploads the owner's own video clips to the owner's own channel.</li>
+    <li><strong>Google Drive API (<code>drive.file</code>)</strong> — reads and writes only the files this app creates or the owner explicitly selects.</li>
+    <li><strong>Gmail API (read-only)</strong> — reads the owner's own university mailbox to summarise coursework-related email.</li>
+    <li><strong>Google Calendar API</strong> — reads and writes events in a dedicated calendar owned by the user.</li>
+    <li><strong>Google Classroom API (read-only)</strong> — reads course announcements and coursework due dates.</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>Does not sell, share, or transfer any user data to third parties.</li>
+    <li>Does not use Google user data for advertising or training models.</li>
+    <li>Does not access contacts, passwords, payment data, or files the owner did not create or select.</li>
+    <li>Does not allow other people to sign in.</li>
+  </ul>
+
+  <h2>Where data is stored</h2>
+  <p>All data stays on the owner's own machine. OAuth tokens are stored locally and can be revoked at any time.</p>
+
+  <h2>Privacy</h2>
+  <p>Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <footer>
+    Contact: <code>zzzanimelovers@gmail.com</code><br>
+    Last updated: 1 November 2026
+  </footer>
+</div>
+</body>
+</html>
